@@ -1,0 +1,14 @@
+torch
+torchvision
+torch-geometric
+numpy
+pandas
+scipy
+scikit-image
+opencv-python
+pillow
+matplotlib
+
+# Optional: only needed by models/patch_align.py::embed_texts_with_openai,
+# which none of the reported experiments call.
+# openai

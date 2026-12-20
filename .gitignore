@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor / local tooling
+.DS_Store
+.vscode/
+.idea/
+.claude/
+
+# Data, checkpoints and experiment outputs (never committed)
+data/
+checkpoints/
+outputs/
+*.pt
+*.pth
+*.ckpt
+
+# Thesis sources are kept out of the public repository
+thesis/
